@@ -1,13 +1,13 @@
 {
  "app": "Odds & Whiskers",
- "version": "3.0.0",
- "zip": "BetterBot-3.0.0.zip",
- "sha256": "f2b3a88ed6b8c0249be63540c54626454ebdc2179d102d2d4d01c779a045d37a",
- "notes": "Bigger and Fatter: Polymarket US joins Kalshi as a second exchange. Open it from the tab on the edge of the window: browse Polymarket US\u2019s live 15-minute BTC, ETH, SOL and XRP markets, and test your strategy and the Litter Box models there with fake money, on its real prices. Each exchange is its own workspace with its own balance, bets, history and fake-money results. Switching changes only what you\u2019re looking at; your layout, sidekick, text size and shortcuts work in both. What works on Polymarket US: every strategy is checked against both exchanges\u2019 published market rules (same 15-minute windows, the same CF Benchmarks price index, the same settlement rule) and marked Works, Partly or Not available with a one-line reason, such as \u201cPolymarket US has no 15-minute DOGE market\u201d.",
- "published_at": 1792220681.8614545,
- "built_at": 1792220682.1722763,
+ "version": "3.1.0",
+ "zip": "BetterBot-3.1.0.zip",
+ "sha256": "94dcf9188723fc5770eb0f21a712ce6deab1ee141d77362aeabca3aae45f15e9",
+ "notes": "Numbers You Can Trust: accounts at a glance, bug-or-bad-luck check, Litter Box copies with versions, honest results everywhere, command search (Ctrl+K).",
+ "published_at": 1792516517.80761,
+ "built_at": 1792516521.3303227,
  "downloads": {
-  "windows": "../downloads/OddsAndWhiskers-3.0.0-windows.zip",
-  "macos": "../downloads/OddsAndWhiskers-3.0.0-macos.zip"
+  "windows": "../downloads/OddsAndWhiskers-3.1.0-windows.zip",
+  "macos": "../downloads/OddsAndWhiskers-3.1.0-macos.zip"
  }
 }

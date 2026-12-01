@@ -1,13 +1,13 @@
 {
  "app": "Odds & Whiskers",
- "version": "3.2.1",
- "zip": "BetterBot-3.2.1.zip",
- "sha256": "f65b3ae57e18a5e6148f3ab0d0e0f72001485996faf3492d8efe8efcc7f6772c",
- "notes": "Plain-language message when the 30-day real-money confirmation needs renewing.",
- "published_at": 1796148785.0120003,
- "built_at": 1796148785.4242957,
+ "version": "3.2.2",
+ "zip": "BetterBot-3.2.2.zip",
+ "sha256": "b37f5cc6c4c4c024a62d8bc513047cb57eb323de48f3777f94831f2ca3e3dd20",
+ "notes": "Choose how long a real-money confirmation lasts (7-90 days), and clear step-by-step instructions when real money can't start.",
+ "published_at": 1796149424.543928,
+ "built_at": 1796149424.9293783,
  "downloads": {
-  "windows": "../downloads/OddsAndWhiskers-3.2.1-windows.zip",
-  "macos": "../downloads/OddsAndWhiskers-3.2.1-macos.zip"
+  "windows": "../downloads/OddsAndWhiskers-3.2.2-windows.zip",
+  "macos": "../downloads/OddsAndWhiskers-3.2.2-macos.zip"
  }
 }

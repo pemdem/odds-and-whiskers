@@ -1,13 +1,13 @@
 {
  "app": "Odds & Whiskers",
- "version": "3.2.2",
- "zip": "BetterBot-3.2.2.zip",
- "sha256": "b37f5cc6c4c4c024a62d8bc513047cb57eb323de48f3777f94831f2ca3e3dd20",
- "notes": "Choose how long a real-money confirmation lasts (7-90 days), and clear step-by-step instructions when real money can't start.",
- "published_at": 1796149424.543928,
- "built_at": 1796149424.9293783,
+ "version": "3.2.3",
+ "zip": "BetterBot-3.2.3.zip",
+ "sha256": "910b57f41eed26bd83450030d570af3fb3260ac4f6d534ea4ddbdf1516093bcd",
+ "notes": "The app always opens: when real money isn't ready the bot waits on hold (no bets) and shows what to do.",
+ "published_at": 1796149737.101669,
+ "built_at": 1796149737.4962764,
  "downloads": {
-  "windows": "../downloads/OddsAndWhiskers-3.2.2-windows.zip",
-  "macos": "../downloads/OddsAndWhiskers-3.2.2-macos.zip"
+  "windows": "../downloads/OddsAndWhiskers-3.2.3-windows.zip",
+  "macos": "../downloads/OddsAndWhiskers-3.2.3-macos.zip"
  }
 }
